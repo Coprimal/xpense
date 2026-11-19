@@ -22,7 +22,7 @@ export function AppHeader() {
           <ThemeToggle />
           <Button variant="ghost" size="icon" asChild aria-label={t('app.githubAria')}>
             <a
-              href="https://github.com/dinhanhthi/xpense"
+              href="https://github.com/Coprimal/xpense"
               target="_blank"
               rel="noopener noreferrer"
             >

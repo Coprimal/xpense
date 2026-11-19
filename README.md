@@ -10,6 +10,8 @@ in your browser. No backend, no accounts, no telemetry — your data stays on yo
 in IndexedDB.
 </p>
 
+<p align="center"><a href="https://xpense.coprimal.dev">xpense.coprimal.dev</a></p>
+
 ## Features
 
 - **Multi-group**: one workspace per trip, household, or shared event.
@@ -70,3 +72,7 @@ database, plus clear the `xpense-theme` localStorage entry.
 
 Vite 6, React 18, TypeScript, Tailwind CSS v3, shadcn/ui (Radix), Zustand, Dexie,
 lz-string, react-router v6, Vitest.
+
+## License
+
+MIT © [Coprimal](https://coprimal.dev), see [LICENSE](LICENSE).
